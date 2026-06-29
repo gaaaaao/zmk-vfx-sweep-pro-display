@@ -53,7 +53,7 @@ int zmk_widget_logo_init(struct zmk_widget_logo *widget, lv_obj_t *parent) {
 
   // 创建文本标签，显示 "NXT kb"
   lv_obj_t *label = lv_label_create(row_container);
-  lv_label_set_text(label, "NXTkb");
+  lv_label_set_text(label, "GAAAAAO");
   lv_obj_set_style_text_align(label, LV_TEXT_ALIGN_LEFT, 0);
   lv_obj_set_style_text_font(label, &font_18_big_john, LV_PART_MAIN);
   // 交叉轴对齐方式
