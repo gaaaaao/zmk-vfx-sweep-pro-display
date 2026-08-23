@@ -27,6 +27,7 @@ int zmk_widget_logo_init(struct zmk_widget_logo *widget, lv_obj_t *parent) {
   lv_obj_set_height(main_container, 30);
   lv_obj_set_width(main_container, lv_obj_get_width(parent));
   lv_obj_set_style_border_width(main_container, 0, 0);
+  lv_obj_clear_flag(main_container, LV_OBJ_FLAG_SCROLLABLE);
 
   // 设置交叉轴的对齐方式，使图像和文本垂直居中
   lv_obj_set_flex_align(main_container, LV_FLEX_ALIGN_CENTER,
@@ -41,8 +42,10 @@ int zmk_widget_logo_init(struct zmk_widget_logo *widget, lv_obj_t *parent) {
   lv_obj_set_flex_flow(row_container, LV_FLEX_FLOW_ROW);
   lv_obj_set_style_pad_gap(row_container, 5, 0);
   lv_obj_set_height(row_container, 30);
+  lv_obj_set_width(row_container, LV_PCT(100));
   lv_obj_set_style_pad_all(row_container, 0, 0);
   lv_obj_set_style_border_width(row_container, 0, 0);
+  lv_obj_clear_flag(row_container, LV_OBJ_FLAG_SCROLLABLE);
 
   // 创建图片对象并添加到 row_container
   lv_obj_t *image = lv_image_create(row_container);
